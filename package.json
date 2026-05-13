@@ -43,7 +43,7 @@
     "ember-truth-helpers": "1.2.0",
     "ember-try": "0.2.2",
     "liquid-fire": "0.23.0",
-    "moment": "2.11.2",
+    "moment": "2.29.4",
     "moment-timezone": "0.5.1"
   },
   "dependencies": {
